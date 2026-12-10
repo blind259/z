@@ -90,10 +90,10 @@ jobs:
           ls -lah packages || true
           ls -lah bin || true
 
-      - name: Download custom APK Zip
+      - name: Download custom APK
         run: |
-          mkdir -p packages
-          wget -O packages/com.bilibili.AzurLane.zip "https://github.com/blind259/z/releases/download/last/com.bilibili.AzurLane.zip"
+          rm -f packages/*
+          wget -O packages/com.bilibili.AzurLane.apk "https://github.com/blind259/z/releases/download/new_apk/blhx_9.8.3_202611161705_20261126_043553_abcf8.apk"
       - name: Install Python deps (if any) and patch
         run: |
           python3 -m pip install --upgrade pip
