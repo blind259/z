@@ -93,7 +93,7 @@ jobs:
       - name: Download custom APK Zip
         run: |
           mkdir -p packages
-          wget -O packages/com.bilibili.AzurLane.zip "https://github.com/blind259/z/releases/download/last/com.bilibili.AzurLane.zip
+          wget -O packages/com.bilibili.AzurLane.zip "https://github.com/blind259/z/releases/download/last/com.bilibili.AzurLane.zip"
       - name: Install Python deps (if any) and patch
         run: |
           python3 -m pip install --upgrade pip
