@@ -225,6 +225,11 @@ def extract_from_packages():
 
     archive = candidates[0]
     logging.info(f'Using archive: {archive}')
+    
+    if archive.endswith('.apk'):
+        logging.info('Found an APK directly, no need to extract. Copying to apk_build...')
+        shutil.copy(archive, os.path.join(os.getcwd(), f'{pkg}.apk'))
+        return
 
     # Try to use bundled 7zz first
     sevenz = executable_path('7zz')
